@@ -1,0 +1,6 @@
+[submodule "food-server"]
+	path = food-server
+	url = https://github.com/ndt-0152/food-server
+[submodule "food-admin"]
+	path = food-admin
+	url = https://github.com/ndt-0152/food-admin
